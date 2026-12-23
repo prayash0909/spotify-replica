@@ -10,6 +10,10 @@ A Spotify-inspired music streaming interface built with React and Vite. It provi
 - Music player bar with playback controls
 - Search and playlist navigation
 
+## Screenshot
+
+![Spotify Replica Homepage](screenshots/homepage.png)
+
 ## Tech Stack
 
 - React 19
