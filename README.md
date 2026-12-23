@@ -1,16 +1,54 @@
-# React + Vite
+# Spotify Replica
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Spotify-inspired music streaming interface built with React and Vite. It provides a clean music-player layout with navigation, song listings, and playback controls.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Spotify-inspired user interface
+- Sidebar navigation
+- Song listings
+- Music player bar with playback controls
+- Search and playlist navigation
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- JavaScript
+- Vite
+- CSS
+- Lucide React
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/prayash0909/spotify-replica.git
+cd spotify-replica
+npm install
+npm run dev
+```
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run lint` - Run ESLint
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── context/
+├── data/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Author
+
+Prayash Kumar Sabar
+
+[GitHub](https://github.com/prayash0909)
