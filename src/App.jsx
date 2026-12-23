@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 import Sidebar from "./components/Sidebar";
-import Topbar from "./components/Topbar";
+import Topbar from "./components/TopBar";
 import MainContent from "./components/MainContent";
 import PlayerBar from "./components/PlayerBar";
 import { PlayerProvider } from "./context/PlayerContext";
